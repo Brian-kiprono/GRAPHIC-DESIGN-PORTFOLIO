@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Nova Ray · Creative Technologist & Graphic Designer</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Canvas for dynamic glittering stars & giant ring -->
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <div class="app-container">
+    
+    <!-- PROFILE HERO SECTION -->
+    <section class="glass-panel hero-profile">
+      <div class="portrait-frame">
+        <img src="https://placehold.co/300x300/1e2430/f0f2f5?text=Nova+Ray" alt="Designer Portrait" class="portrait-img">
+      </div>
+      <div class="hero-text">
+        <h1 class="designation">Creative Visionary</h1>
+        <div class="tagline">
+          <span><i class="fas fa-palette"></i> Graphic Design</span>
+          <span><i class="fas fa-crop-alt"></i> UI/UX</span>
+          <span><i class="fas fa-bullhorn"></i> Branding</span>
+          <span><i class="fas fa-cubes"></i> Digital Content</span>
+        </div>
+        <div class="expertise-badges">
+          <span class="badge">Visual Communication</span>
+          <span class="badge">Design Systems</span>
+          <span class="badge">Interactive Prototypes</span>
+        </div>
+        <div class="cta-buttons">
+          <button class="btn btn-primary" id="connectBtn"><i class="fas fa-comment-dots"></i> Let's collaborate</button>
+          <button class="btn" id="exploreBtn"><i class="fas fa-arrow-right"></i> Explore process</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROBLEM BREAKDOWN STEPS -->
+    <section class="glass-panel">
+      <div class="section-header">
+        <h2>🔍 Deconstructing Complexity</h2>
+        <p>How I transform abstract challenges into clear visual solutions</p>
+      </div>
+      <div class="breakdown-grid" id="stepsContainer"></div>
+    </section>
+
+    <!-- WIREFRAMES / FLOWCHARTS -->
+    <section class="glass-panel wireframe-showcase">
+      <div class="flowchart-svg-container">
+        <svg width="100%" height="220" viewBox="0 0 400 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="15" y="30" width="90" height="45" rx="12" fill="rgba(255,123,92,0.15)" stroke="#ff7b5c" stroke-width="1.5" />
+          <text x="60" y="58" text-anchor="middle" fill="#f0f2f5" font-size="12" font-weight="600">Research</text>
+          <line x1="105" y1="52" x2="145" y2="52" stroke="#3dd6c8" stroke-width="2" stroke-dasharray="5 4"/>
+          <rect x="150" y="30" width="90" height="45" rx="12" fill="rgba(61,214,200,0.1)" stroke="#3dd6c8" stroke-width="1.5" />
+          <text x="195" y="58" text-anchor="middle" fill="#f0f2f5" font-size="12" font-weight="600">Ideate</text>
+          <line x1="240" y1="52" x2="280" y2="52" stroke="#f9a88b" stroke-width="2" />
+          <rect x="285" y="30" width="90" height="45" rx="12" fill="rgba(249,168,139,0.12)" stroke="#f9a88b" stroke-width="1.5" />
+          <text x="330" y="58" text-anchor="middle" fill="#f0f2f5" font-size="12" font-weight="600">Wireframe</text>
+          <path d="M330 75 L330 105 L195 105 L195 128" stroke="#5b8def" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
+          <rect x="140" y="130" width="110" height="40" rx="20" fill="rgba(91,141,239,0.2)" stroke="#5b8def" stroke-width="2" />
+          <text x="195" y="155" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Prototype</text>
+        </svg>
+      </div>
+      <div class="wireframe-text">
+        <h3>Framework driven</h3>
+        <p><i class="fas fa-circle-nodes"></i> Every large problem is split into research, user flows, and iterative wireframing.</p>
+        <p>The giant ring in the background symbolizes continuous improvement loops.</p>
+      </div>
+    </section>
+    
+    <footer>
+      <span>© 2025 Nova Ray · Creative Technologist. Crafted with precision.</span>
+    </footer>
+  </div>
+
+  <!-- JavaScript Files -->
+  <script src="js/steps.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
